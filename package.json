@@ -1,0 +1,22 @@
+{
+  "name": "bizpro-job-feeds",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Admin app for BizPro Job Feeds.",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "build": "wp-scripts build src/index.js src/editor.js",
+    "start": "wp-scripts start src/index.js src/editor.js",
+    "lint:js": "wp-scripts lint-js src",
+    "lint:css": "wp-scripts lint-style \"src/**/*.css\""
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^37.1.0"
+  },
+  "dependencies": {
+    "@wordpress/api-fetch": "^8.1.0",
+    "@wordpress/element": "^10.1.0",
+    "@wordpress/i18n": "^7.1.0",
+    "@wordpress/url": "^5.1.0"
+  }
+}

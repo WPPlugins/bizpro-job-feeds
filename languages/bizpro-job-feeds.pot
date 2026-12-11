@@ -1,0 +1,2407 @@
+# Copyright (C) 2026 BIZPROWEB
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: BizPro Job Feeds 3.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bizpro-job-feeds\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-01T16:34:58+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: bizpro-job-feeds\n"
+
+#. Plugin Name of the plugin
+#: bizpro-job-feeds.php
+#: includes/class-bizpro-job-feeds-admin.php:32
+#: includes/class-bizpro-job-feeds-admin.php:115
+#: includes/class-bizpro-job-feeds-admin.php:126
+#: includes/class-bizpro-job-feeds-admin.php:232
+#: build/index.js:1
+#: build/index.js:9
+#: src/app/App.js:195
+#: src/ui/icons.js:93
+msgid "BizPro Job Feeds"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: bizpro-job-feeds.php
+msgid "https://slistudios.com/apps/bizpro-job-feeds/"
+msgstr ""
+
+#. Description of the plugin
+#: bizpro-job-feeds.php
+msgid "Always-fresh XML job feeds for LinkedIn, built live from your jobs. No cron jobs or scheduled exports. Works with any job post type."
+msgstr ""
+
+#. Author of the plugin
+#: bizpro-job-feeds.php
+msgid "BIZPROWEB"
+msgstr ""
+
+#. Author URI of the plugin
+#: bizpro-job-feeds.php
+msgid "https://bizproweb.net"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-admin.php:33
+msgid "When a job board or anyone else requests one of this site's job feeds, the time of the request and the name of the requesting software (its user agent) are recorded, for the last 20 requests per feed. This shows site administrators that job boards are reading the feeds. IP addresses are not stored, and nothing is sent to other servers."
+msgstr ""
+
+#. translators: %s: name of the previous plugin version.
+#: includes/class-bizpro-job-feeds-admin.php:62
+#, php-format
+msgid "\"%1$s\" is network-active, so it keeps serving this site's feeds for now and nothing has been moved yet. Once BizPro Job Feeds is active on every site that uses it, network-deactivate \"%1$s\": each site then moves its feeds, settings and jobs over on its next visit, and feed addresses do not change."
+msgstr ""
+
+#. translators: 1: name of the previous plugin version, 2: link to the Plugins screen.
+#: includes/class-bizpro-job-feeds-admin.php:71
+#, php-format
+msgid "BizPro Job Feeds has taken over from \"%1$s\": your feeds, settings and jobs were moved, and feed addresses have not changed. \"%1$s\" is deactivated and can now be deleted on the %2$s screen; deleting it keeps your data."
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-admin.php:73
+#: includes/class-bizpro-job-feeds-admin.php:108
+msgid "Plugins"
+msgstr ""
+
+#. translators: %d: number of feeds.
+#: includes/class-bizpro-job-feeds-admin.php:100
+#, php-format
+msgid "BizPro Job Feeds imported %d feed from Job Board Feeds, its earlier name. Your feed addresses have not changed."
+msgid_plural "BizPro Job Feeds imported %d feeds from Job Board Feeds, its earlier name. Your feed addresses have not changed."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: link to the Plugins screen.
+#: includes/class-bizpro-job-feeds-admin.php:107
+#, php-format
+msgid "To finish, deactivate and delete the old \"Job Board Feeds\" plugin on the %s screen."
+msgstr ""
+
+#. translators: Short dashboard menu label for the plugin.
+#: includes/class-bizpro-job-feeds-admin.php:117
+msgid "Job Feeds"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-admin.php:126
+#: build/index.js:3
+#: build/index.js:9
+#: src/app/App.js:90
+#: src/app/App.js:171
+#: src/app/App.js:176
+#: src/app/FeedList.js:110
+msgid "Feeds"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-admin.php:127
+msgid "BizPro Job Feeds Settings"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-admin.php:127
+#: includes/class-bizpro-job-feeds-admin.php:169
+#: build/index.js:8
+#: build/index.js:9
+#: src/app/App.js:96
+#: src/app/App.js:160
+#: src/app/Settings.js:118
+msgid "Settings"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-admin.php:233
+msgid "The admin app is missing its build files. Reinstall the plugin, or run \"npm run build\" in the plugin folder if you are developing it."
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-admin.php:237
+msgid "BizPro Job Feeds needs JavaScript to show its settings."
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-endpoint.php:146
+msgid "Invalid or missing feed key."
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-filters.php:18
+#: includes/class-bizpro-job-feeds-sources.php:19
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:54
+msgid "Custom field"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-filters.php:19
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:53
+#: src/app/tabs/Jobs.js:58
+#: src/app/tabs/Mapping.js:70
+msgid "Taxonomy"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-filters.php:20
+msgid "Specific jobs (post IDs)"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-filters.php:28
+msgid "is"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-filters.php:29
+msgid "is not"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-filters.php:30
+msgid "contains"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-filters.php:31
+msgid "does not contain"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-filters.php:32
+msgid "is one of (comma separated)"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-filters.php:33
+msgid "is none of (comma separated)"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-filters.php:34
+msgid "has a value"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-filters.php:35
+msgid "is empty"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-filters.php:38
+msgid "has any of these terms"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-filters.php:39
+msgid "has none of these terms"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-filters.php:40
+msgid "has any term"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-filters.php:41
+msgid "has no terms"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-filters.php:44
+msgid "only these IDs"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-filters.php:45
+msgid "all except these IDs"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:28
+#: build/index.js:9
+#: src/app/Settings.js:294
+msgid "Company"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:29
+msgid "Location"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:30
+msgid "How to apply"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:31
+msgid "Salary"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:32
+msgid "Details"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:47
+#: includes/formats/class-bizpro-job-feeds-format-linkedin.php:33
+#: build/index.js:9
+#: src/app/Settings.js:302
+msgid "Company name"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:51
+msgid "Leave empty to use the company name from BizPro Job Feeds Settings."
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:54
+#: build/index.js:9
+#: src/app/Settings.js:316
+msgid "Company website"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:60
+#: includes/formats/class-bizpro-job-feeds-format-linkedin.php:52
+msgid "City"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:65
+msgid "State or region"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:68
+msgid "For example: FL or Ontario."
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:71
+msgid "Country code"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:75
+msgid "Two letters, for example US, CA or GB."
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:78
+msgid "ZIP or postal code"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:83
+msgid "Workplace"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:87
+msgid "On-site"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:88
+msgid "Hybrid"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:89
+msgid "Remote"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:93
+#: includes/formats/class-bizpro-job-feeds-format-linkedin.php:57
+msgid "Apply URL"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:97
+msgid "Where applicants apply, such as your applicant tracking system. Leave empty to send them to the job page."
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:98
+msgid "Where applicants apply, such as your applicant tracking system. Job boards need this: jobs have no public page to fall back to."
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:101
+msgid "Apply email"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:106
+msgctxt "salary"
+msgid "Minimum"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:111
+msgctxt "salary"
+msgid "Maximum"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:116
+msgid "Currency"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:120
+msgid "Three letters, for example USD or EUR."
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:123
+msgctxt "salary period, e.g. per hour"
+msgid "Per"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:127
+msgctxt "salary period"
+msgid "Hour"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:128
+msgctxt "salary period"
+msgid "Day"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:129
+msgctxt "salary period"
+msgid "Week"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:130
+msgctxt "salary period"
+msgid "Month"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:131
+msgctxt "salary period"
+msgid "Year"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:135
+#: includes/formats/class-bizpro-job-feeds-format-linkedin.php:61
+msgid "Employment type"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:139
+msgid "Full time"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:140
+msgid "Part time"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:141
+msgid "Contract"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:142
+msgid "Temporary"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:143
+msgctxt "employment type"
+msgid "Internship"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:144
+msgid "Volunteer"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:145
+msgctxt "employment type"
+msgid "Other"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:149
+#: includes/formats/class-bizpro-job-feeds-format-linkedin.php:65
+msgid "Experience level"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:153
+msgctxt "experience level"
+msgid "Internship"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:154
+msgid "Entry level"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:155
+msgid "Associate"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:156
+msgid "Mid-senior level"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:157
+msgid "Director"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:158
+msgid "Executive"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:159
+msgid "Not applicable"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:163
+msgid "Job ID or reference"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:166
+msgid "Your own reference, for example from your applicant tracking system."
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:169
+msgid "Industry"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:174
+msgid "Expiry date"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-fields.php:177
+msgid "After this day the job is left out of every feed. Leave empty to keep it in."
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-metabox.php:71
+msgid "Job details"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-job-metabox.php:98
+msgctxt "group of job fields"
+msgid "Other"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs-rest-controller.php:54
+msgid "Sorry, you are not allowed to view jobs."
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:53
+msgid "Job openings, published to job boards by BizPro Job Feeds."
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:115
+msgctxt "post type general name"
+msgid "Jobs"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:116
+msgctxt "post type singular name"
+msgid "Job"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:117
+msgctxt "admin menu"
+msgid "Jobs"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:118
+msgctxt "add new on admin bar"
+msgid "Job"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:119
+#: includes/class-bizpro-job-feeds-jobs.php:120
+msgid "Add New Job"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:121
+msgid "New Job"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:122
+msgid "Edit Job"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:123
+msgid "View Job"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:124
+msgid "View Jobs"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:125
+msgid "All Jobs"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:126
+msgid "Search Jobs"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:127
+msgid "No jobs found."
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:128
+msgid "No jobs found in Trash."
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:129
+msgid "Job Archives"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:130
+msgid "Job Attributes"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:131
+msgid "Insert into job"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:132
+msgid "Uploaded to this job"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:133
+msgid "Job image"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:134
+msgid "Set job image"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:135
+msgid "Remove job image"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:136
+msgid "Use as job image"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:137
+msgid "Filter jobs list"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:138
+msgid "Jobs list navigation"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:139
+msgid "Jobs list"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:140
+msgid "Job published."
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:141
+msgid "Job published privately."
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:142
+msgid "Job reverted to draft."
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:143
+msgid "Job scheduled."
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:144
+msgid "Job updated."
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:145
+msgid "Job Link"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-jobs.php:146
+msgid "A link to a job."
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-rest.php:257
+msgid "No settings were sent."
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-rest.php:343
+msgid "Published date"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-rest.php:344
+msgid "Modified date"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-rest.php:345
+#: includes/class-bizpro-job-feeds-sources.php:31
+msgid "Title"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-rest.php:346
+msgid "Menu order"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-rest.php:347
+#: includes/class-bizpro-job-feeds-sources.php:30
+msgid "Post ID"
+msgstr ""
+
+#. translators: %s: feed name.
+#: includes/class-bizpro-job-feeds-rest.php:487
+#, php-format
+msgid "%s (copy)"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-rest.php:547
+msgid "That did not look like a BizPro Job Feeds settings file. Nothing was changed."
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-rest.php:620
+msgid "Unknown post type."
+msgstr ""
+
+#. translators: %s: this site's host name.
+#: includes/class-bizpro-job-feeds-rest.php:792
+#, php-format
+msgid "Not tested: this address is not on %s. Old URLs are matched by path and query, so it works once it points at this site."
+msgstr ""
+
+#. translators: %s: error message.
+#: includes/class-bizpro-job-feeds-rest.php:813
+#, php-format
+msgid "Could not test from the server (%s). Open the link in your browser to check."
+msgstr ""
+
+#. translators: %d: number of jobs.
+#: includes/class-bizpro-job-feeds-rest.php:823
+#, php-format
+msgid "Working: %d job."
+msgid_plural "Working: %d jobs."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: redirect target.
+#: includes/class-bizpro-job-feeds-rest.php:829
+#, php-format
+msgid "Redirects to %s — another plugin (e.g. WP All Export) is still answering this URL."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-bizpro-job-feeds-rest.php:835
+#, php-format
+msgid "Not working (HTTP %d). The web server may be handling this URL before WordPress sees it."
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-rest.php:868
+msgid "That feed no longer exists."
+msgstr ""
+
+#. translators: %s: format label.
+#: includes/class-bizpro-job-feeds-settings.php:34
+#, php-format
+msgid "%s Jobs"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-sources.php:18
+#: build/index.js:6
+#: src/app/tabs/Mapping.js:42
+msgid "Post field"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-sources.php:20
+msgid "Taxonomy terms"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-sources.php:21
+#: build/index.js:6
+#: src/app/tabs/Mapping.js:87
+msgid "Fixed text"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-sources.php:22
+msgid "Template"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-sources.php:32
+msgid "Content (formatted, no page-builder output)"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-sources.php:33
+msgid "Content (all \"the_content\" filters)"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-sources.php:34
+msgid "Content (raw, as stored)"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-sources.php:35
+msgid "Excerpt"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-sources.php:36
+msgid "Permalink (job page URL)"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-sources.php:37
+msgid "Slug"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-sources.php:38
+msgid "Published date (site time)"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-sources.php:39
+msgid "Published date (UTC)"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-sources.php:40
+msgid "Modified date (site time)"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-sources.php:41
+msgid "Modified date (UTC)"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-sources.php:42
+msgid "Author display name"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-sources.php:43
+msgid "Featured image URL"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-sources.php:52
+msgid "As is"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-sources.php:53
+msgid "Plain text (remove HTML, tidy spaces)"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-sources.php:54
+msgid "Clean HTML (basic tags only)"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-sources.php:55
+msgid "CODE_STYLE (e.g. \"Full time\" → FULL_TIME)"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-sources.php:56
+msgid "Date: 2026-01-31 14:05:00 (UTC)"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-sources.php:57
+msgid "Date: ISO 8601 (UTC)"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-sources.php:58
+msgid "Date: RFC 2822 (UTC)"
+msgstr ""
+
+#: includes/class-bizpro-job-feeds-sources.php:59
+msgid "Date: Unix timestamp"
+msgstr ""
+
+#: includes/formats/class-bizpro-job-feeds-format-linkedin.php:21
+msgid "LinkedIn"
+msgstr ""
+
+#: includes/formats/class-bizpro-job-feeds-format-linkedin.php:27
+msgid "Your unique job ID"
+msgstr ""
+
+#: includes/formats/class-bizpro-job-feeds-format-linkedin.php:30
+msgid "Must never change for a job. The post ID is ideal."
+msgstr ""
+
+#: includes/formats/class-bizpro-job-feeds-format-linkedin.php:37
+msgid "LinkedIn company page ID"
+msgstr ""
+
+#: includes/formats/class-bizpro-job-feeds-format-linkedin.php:38
+msgid "Optional. Links the job to your LinkedIn company page."
+msgstr ""
+
+#: includes/formats/class-bizpro-job-feeds-format-linkedin.php:41
+msgid "Job title"
+msgstr ""
+
+#: includes/formats/class-bizpro-job-feeds-format-linkedin.php:45
+msgid "Job description (basic HTML allowed)"
+msgstr ""
+
+#: includes/formats/class-bizpro-job-feeds-format-linkedin.php:49
+msgid "Location, e.g. \"Miami, FL\""
+msgstr ""
+
+#: includes/formats/class-bizpro-job-feeds-format-linkedin.php:53
+msgid "State / region"
+msgstr ""
+
+#: includes/formats/class-bizpro-job-feeds-format-linkedin.php:54
+msgid "Country code, e.g. \"US\""
+msgstr ""
+
+#: includes/formats/class-bizpro-job-feeds-format-linkedin.php:55
+msgid "ZIP / postal code"
+msgstr ""
+
+#: includes/formats/class-bizpro-job-feeds-format-linkedin.php:69
+msgid "Workplace type"
+msgstr ""
+
+#: includes/formats/class-bizpro-job-feeds-format-linkedin.php:72
+msgid "Expiration date"
+msgstr ""
+
+#: includes/formats/class-bizpro-job-feeds-format-linkedin.php:73
+msgid "LinkedIn industry codes"
+msgstr ""
+
+#: includes/formats/class-bizpro-job-feeds-format-linkedin.php:74
+msgid "LinkedIn job function codes"
+msgstr ""
+
+#. translators: %s: XML element name.
+#: includes/formats/class-bizpro-job-feeds-format.php:107
+#, php-format
+msgid "Required element \"%s\" is empty."
+msgstr ""
+
+#. translators: 1: value, 2: element name, 3: list of allowed values.
+#: includes/formats/class-bizpro-job-feeds-format.php:121
+#, php-format
+msgid "\"%1$s\" is not a standard value for \"%2$s\". Expected one of: %3$s"
+msgstr ""
+
+#. translators: 1: element name, 2: number of jobs, 3: comma separated post IDs.
+#: includes/formats/class-bizpro-job-feeds-format.php:145
+#, php-format
+msgid "\"%1$s\" is the same on %2$d jobs (post IDs %3$s). Job boards may treat these as duplicates."
+msgstr ""
+
+#. translators: The empty choice of a select field.
+#: build/editor.js:3
+#: src/editor/FieldControl.js:47
+msgid "—"
+msgstr ""
+
+#: build/editor.js:3
+#: src/editor/hints.js:49
+msgid "Enter a full web address, starting with https://"
+msgstr ""
+
+#: build/editor.js:3
+#: src/editor/hints.js:56
+msgid "Enter a valid email address."
+msgstr ""
+
+#: build/editor.js:3
+#: src/editor/hints.js:60
+msgid "Use a two-letter country code, for example US."
+msgstr ""
+
+#: build/editor.js:3
+#: src/editor/hints.js:67
+msgid "Use a three-letter currency code, for example USD."
+msgstr ""
+
+#: build/editor.js:3
+#: src/editor/hints.js:74
+msgid "Use a number without a currency sign, for example 45000."
+msgstr ""
+
+#: build/editor.js:3
+#: src/editor/hints.js:100
+msgid "The minimum is higher than the maximum."
+msgstr ""
+
+#: build/editor.js:3
+#: src/editor/hints.js:109
+msgid "This job has expired and is left out of feeds."
+msgstr ""
+
+#: build/index.js:1
+#: src/ui/components.js:446
+msgid "Show options"
+msgstr ""
+
+#: build/index.js:1
+#: src/ui/components.js:465
+msgid "No matches. You can type any value."
+msgstr ""
+
+#: build/index.js:1
+#: src/ui/components.js:503
+msgid "empty"
+msgstr ""
+
+#: build/index.js:1
+#: src/ui/components.js:642
+msgid "Copy"
+msgstr ""
+
+#: build/index.js:1
+#: src/ui/components.js:661
+msgid "Copied to clipboard"
+msgstr ""
+
+#: build/index.js:1
+#: src/ui/components.js:697
+msgid "Open in a new tab"
+msgstr ""
+
+#: build/index.js:1
+#: src/ui/components.js:764
+msgid "More actions"
+msgstr ""
+
+#: build/index.js:1
+#: src/ui/components.js:929
+msgid "Close"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:2
+#: src/app/ImportDialog.js:91
+#: src/ui/components.js:979
+msgid "Cancel"
+msgstr ""
+
+#: build/index.js:1
+#: src/ui/components.js:986
+msgid "Continue"
+msgstr ""
+
+#: build/index.js:1
+#: build/index.js:10
+#: src/app/App.js:294
+#: src/ui/components.js:1048
+msgid "Dismiss"
+msgstr ""
+
+#: build/index.js:1
+#: src/app/utils.js:47
+msgid "just now"
+msgstr ""
+
+#: build/index.js:1
+#: src/app/utils.js:66
+msgid "Unknown client"
+msgstr ""
+
+#: build/index.js:1
+#: src/app/utils.js:80
+msgid "Web browser"
+msgstr ""
+
+#. translators: %d: number of jobs.
+#: build/index.js:2
+#: build/index.js:8
+#: src/app/FeedEditor.js:535
+#: src/app/utils.js:130
+#, js-format
+msgid "%d job"
+msgid_plural "%d jobs"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/index.js:2
+#: src/app/ImportDialog.js:81
+msgid "Import settings into this feed"
+msgstr ""
+
+#: build/index.js:2
+#: src/app/ImportDialog.js:82
+msgid "Import a feed"
+msgstr ""
+
+#: build/index.js:2
+#: src/app/ImportDialog.js:84
+msgid "Use a settings file downloaded from BizPro Job Feeds on this or another site."
+msgstr ""
+
+#: build/index.js:2
+#: src/app/ImportDialog.js:57
+msgid "This is not valid JSON. Choose the .json file you downloaded from BizPro Job Feeds, or paste its contents."
+msgstr ""
+
+#: build/index.js:2
+#: src/app/ImportDialog.js:100
+msgid "Replace settings"
+msgstr ""
+
+#: build/index.js:2
+#: src/app/ImportDialog.js:101
+msgid "Import feed"
+msgstr ""
+
+#. translators: %s: feed name.
+#: build/index.js:3
+#: src/app/ImportDialog.js:111
+#, js-format
+msgid "Every setting of “%s” is replaced and the change goes live immediately."
+msgstr ""
+
+#: build/index.js:3
+#: src/app/ImportDialog.js:144
+msgid "Choose a settings file"
+msgstr ""
+
+#: build/index.js:3
+#: src/app/ImportDialog.js:147
+msgid "or drop a .json file here"
+msgstr ""
+
+#: build/index.js:3
+#: src/app/ImportDialog.js:162
+msgid "Paste the contents instead"
+msgstr ""
+
+#: build/index.js:3
+#: src/app/ImportDialog.js:177
+msgid "Settings file contents"
+msgstr ""
+
+#: build/index.js:3
+#: src/app/FeedList.js:113
+msgid "XML job feeds for job boards, built live from your published jobs."
+msgstr ""
+
+#: build/index.js:3
+#: src/app/FeedList.js:121
+msgid "Import"
+msgstr ""
+
+#: build/index.js:3
+#: build/index.js:4
+#: build/index.js:9
+#: src/app/App.js:187
+#: src/app/FeedList.js:128
+#: src/app/FeedList.js:172
+msgid "New feed"
+msgstr ""
+
+#: build/index.js:3
+#: src/app/FeedList.js:140
+msgid "Could not load your feeds"
+msgstr ""
+
+#: build/index.js:3
+#: src/app/FeedList.js:146
+msgid "Try again"
+msgstr ""
+
+#. translators: %d: number of filter rules.
+#: build/index.js:4
+#: src/app/FeedList.js:233
+#, js-format
+msgid "%d filter"
+msgid_plural "%d filters"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/index.js:4
+#: src/app/FeedList.js:248
+msgid "Answers at old URLs"
+msgstr ""
+
+#: build/index.js:4
+#: src/app/FeedList.js:264
+msgid "jobs"
+msgstr ""
+
+#. translators: %s: client name, e.g. LinkedIn.
+#: build/index.js:4
+#: src/app/FeedList.js:283
+#, js-format
+msgid "Read by %s"
+msgstr ""
+
+#: build/index.js:4
+#: src/app/FeedList.js:294
+msgid "Not requested yet"
+msgstr ""
+
+#: build/index.js:4
+#: src/app/FeedList.js:300
+msgid "Waiting for a job board"
+msgstr ""
+
+#: build/index.js:4
+#: src/app/FeedList.js:327
+msgid "Edit"
+msgstr ""
+
+#: build/index.js:4
+#: build/index.js:8
+#: src/app/FeedEditor.js:556
+#: src/app/FeedList.js:332
+msgid "Open feed"
+msgstr ""
+
+#: build/index.js:4
+#: build/index.js:8
+#: src/app/FeedEditor.js:582
+#: src/app/FeedList.js:341
+msgid "Duplicate"
+msgstr ""
+
+#: build/index.js:4
+#: build/index.js:8
+#: src/app/FeedEditor.js:335
+#: src/app/FeedList.js:43
+msgid "Feed duplicated"
+msgstr ""
+
+#: build/index.js:4
+#: build/index.js:8
+#: src/app/FeedEditor.js:336
+#: src/app/FeedList.js:44
+msgid "Give the copy its own name and address."
+msgstr ""
+
+#: build/index.js:4
+#: build/index.js:8
+#: src/app/FeedEditor.js:344
+#: src/app/FeedList.js:52
+msgid "Could not duplicate the feed"
+msgstr ""
+
+#: build/index.js:4
+#: build/index.js:8
+#: src/app/FeedEditor.js:590
+#: src/app/FeedList.js:349
+msgid "Download settings"
+msgstr ""
+
+#: build/index.js:4
+#: build/index.js:8
+#: src/app/FeedEditor.js:356
+#: src/app/FeedList.js:64
+msgid "Could not download the settings"
+msgstr ""
+
+#: build/index.js:4
+#: src/app/FeedList.js:358
+msgid "Delete"
+msgstr ""
+
+#. translators: %s: feed name.
+#: build/index.js:4
+#: build/index.js:8
+#: src/app/FeedEditor.js:365
+#: src/app/FeedList.js:73
+#, js-format
+msgid "Delete “%s”?"
+msgstr ""
+
+#: build/index.js:4
+#: src/app/FeedList.js:80
+msgid "This feed also answers at old feed addresses. Job boards reading this feed or those addresses will get an error. This cannot be undone."
+msgstr ""
+
+#: build/index.js:4
+#: build/index.js:8
+#: src/app/FeedEditor.js:371
+#: src/app/FeedList.js:84
+msgid "Job boards reading this feed will get an error. This cannot be undone."
+msgstr ""
+
+#: build/index.js:4
+#: build/index.js:8
+#: src/app/FeedEditor.js:375
+#: src/app/FeedEditor.js:623
+#: src/app/FeedList.js:88
+msgid "Delete feed"
+msgstr ""
+
+#: build/index.js:4
+#: build/index.js:8
+#: src/app/FeedEditor.js:383
+#: src/app/FeedList.js:97
+msgid "Feed deleted"
+msgstr ""
+
+#: build/index.js:4
+#: build/index.js:8
+#: src/app/FeedEditor.js:387
+#: src/app/FeedList.js:100
+msgid "Could not delete the feed"
+msgstr ""
+
+#: build/index.js:4
+#: src/app/FeedList.js:164
+msgid "Create your first feed"
+msgstr ""
+
+#: build/index.js:4
+#: src/app/FeedList.js:178
+msgid "Import settings"
+msgstr ""
+
+#: build/index.js:4
+#: src/app/FeedList.js:183
+msgid "Pick the post type that holds your jobs, match each feed element to a field, and your feed is live. It updates itself whenever a job changes."
+msgstr ""
+
+#: build/index.js:4
+#: src/app/FeedList.js:390
+msgid "Feed imported"
+msgstr ""
+
+#: build/index.js:4
+#: src/app/FeedList.js:391
+msgid "It is live now. Check the mapping and URLs."
+msgstr ""
+
+#: build/index.js:4
+#: src/app/tabs/Overview.js:28
+msgid "Working"
+msgstr ""
+
+#: build/index.js:4
+#: src/app/tabs/Overview.js:35
+msgid "Problem"
+msgstr ""
+
+#: build/index.js:4
+#: src/app/tabs/Overview.js:39
+msgid "Not tested"
+msgstr ""
+
+#: build/index.js:4
+#: src/app/tabs/Overview.js:21
+msgid "Testing"
+msgstr ""
+
+#: build/index.js:4
+#: src/app/tabs/Overview.js:62
+msgid "Could not test the feed URLs"
+msgstr ""
+
+#: build/index.js:4
+#: build/index.js:5
+#: build/index.js:6
+#: build/index.js:7
+#: src/app/tabs/Overview.js:126
+#: src/app/tabs/Overview.js:132
+#: src/app/tabs/Overview.js:149
+#: src/app/tabs/Overview.js:171
+#: src/app/tabs/Preview.js:86
+msgid "Feed check"
+msgstr ""
+
+#. translators: %d: number of errors.
+#: build/index.js:5
+#: src/app/tabs/Overview.js:135
+#, js-format
+msgid "%d error"
+msgid_plural "%d errors"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/index.js:5
+#: src/app/tabs/Overview.js:140
+msgid "Review issues"
+msgstr ""
+
+#. translators: %d: number of warnings.
+#: build/index.js:6
+#: src/app/tabs/Overview.js:152
+#, js-format
+msgid "%d warning"
+msgid_plural "%d warnings"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:162
+msgid "Review"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:172
+msgid "All good"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:173
+msgid "Every required element has a value"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:186
+msgid "WP All Export is still active"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:191
+msgid "While it is active it keeps answering its own File URL and may overwrite its export file, so the old URLs below only fully switch to BizPro Job Feeds once it is deactivated. Check the feed first, then deactivate WP All Export."
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:200
+msgid "A feed address is not working"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:211
+msgid "Jobs in the feed"
+msgstr ""
+
+#. translators: %s: relative time.
+#: build/index.js:6
+#: src/app/tabs/Overview.js:216
+#, js-format
+msgid "Built %s"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:222
+msgid "Not built yet"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:226
+msgid "Last requested"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:230
+msgid "Never"
+msgstr ""
+
+#. translators: %s: client name.
+#: build/index.js:6
+#: src/app/tabs/Overview.js:235
+#, js-format
+msgid "by %s"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:241
+msgid "Job boards usually check a few times a day"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:251
+msgid "Feed addresses"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:253
+msgid "Give the job board the first address. Each address is tested from your server to confirm it reaches the feed."
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:265
+msgid "Test again"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:83
+msgid "Feed rebuilt"
+msgstr ""
+
+#. translators: %d: number of jobs.
+#: build/index.js:6
+#: src/app/tabs/Overview.js:85
+#, js-format
+msgid "%d jobs in the feed."
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:94
+msgid "Could not rebuild the feed"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:273
+msgid "Rebuild now"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:282
+#: src/app/tabs/Overview.js:433
+msgid "Feed URL"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:287
+msgid "Without .xml"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:293
+#: src/app/tabs/Overview.js:426
+msgid "Old address"
+msgstr ""
+
+#: build/index.js:6
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:282
+#: src/app/tabs/Overview.js:324
+msgid "Static file copy"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:331
+msgid "Written"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:335
+msgid "Not written yet"
+msgstr ""
+
+#. translators: %s: date and time.
+#: build/index.js:6
+#: src/app/tabs/Overview.js:346
+#, js-format
+msgid "Rewritten whenever a job changes. Last written %s."
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:352
+msgid "Click “Rebuild now” to write it."
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:362
+msgid "Backup address"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:365
+msgid "Works even if the web server blocks the addresses above."
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:375
+msgid "Recent requests"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:377
+msgid "Who has read this feed lately. No IP addresses are stored."
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:385
+msgid "No one has requested this feed yet. Once you give the URL to a job board, its visits show up here."
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:394
+msgid "When"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:395
+msgid "Client"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Overview.js:397
+msgid "Address used"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:36
+#: src/app/tabs/Jobs.js:321
+msgid "Check"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:59
+msgid "Field name"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:68
+#: src/app/tabs/Jobs.js:325
+msgid "Rule"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:77
+#: src/app/tabs/Jobs.js:81
+#: src/app/tabs/Jobs.js:326
+msgid "Value"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:89
+msgid "Remove rule"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:120
+msgid "Feed"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:121
+msgid "A name for you, and the job board this feed is written for."
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:127
+msgid "Feed name"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:135
+msgid "e.g. LinkedIn Jobs"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:143
+msgid "Job board format"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:146
+msgid "More formats can be added by extensions."
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:169
+msgid "Which jobs"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:170
+msgid "Only published jobs are included. Drafts, private and password-protected posts are always left out."
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:177
+msgid "Jobs post type"
+msgstr ""
+
+#. translators: %s: post type name.
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:182
+#, js-format
+msgid "“%s” is not a public post type, so this feed is empty. Feeds are public, so they can only use public post types."
+msgstr ""
+
+#. translators: %d: number of posts.
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:192
+#, js-format
+msgid "%d published"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:225
+msgid "Maximum jobs"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:226
+msgid "0 includes every matching job."
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:252
+msgid "Order by"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:262
+#: src/app/tabs/Jobs.js:265
+msgid "Direction"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:271
+msgid "Newest / Z–A first"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:278
+msgid "Oldest / A–Z first"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:291
+msgid "Filters"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:292
+msgid "Optional. With rules, a job must match all of them. Leave empty to include every published job."
+msgstr ""
+
+#. translators: %s: "12 jobs".
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:304
+#, js-format
+msgid "%s match"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:323
+msgid "Field / taxonomy"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:356
+msgid "Add another rule"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:357
+msgid "Add a filter rule"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Jobs.js:363
+msgid "Rules without a field or taxonomy are ignored when you save."
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Mapping.js:32
+msgid "Field or value"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Mapping.js:54
+msgid "Custom field name"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Mapping.js:58
+msgid "No custom field by that name on recent jobs. You can still type it."
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Mapping.js:112
+msgid "Empty, but required"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Mapping.js:113
+msgid "Empty"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Mapping.js:136
+msgid "Insert a field…"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Mapping.js:151
+msgid "Company name (Settings)"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Mapping.js:155
+msgid "Company website (Settings)"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Mapping.js:164
+msgid "Build the template"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Mapping.js:165
+msgid "Combine fields and text, e.g. {meta:city}, {meta:state}. Add fallbacks with |: {meta:apply_url|post:permalink} uses the job page when there is no apply URL."
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Mapping.js:185
+msgid "Format as"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Mapping.js:198
+msgid "Replace values"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Mapping.js:199
+msgid "One rule per line: “Full time => FULL_TIME”. “* => OTHER” is a fallback for anything not listed; “text =>” with nothing after the arrow removes a value."
+msgstr ""
+
+#: build/index.js:6
+#: build/index.js:7
+#: src/app/tabs/Mapping.js:228
+#: src/app/tabs/Mapping.js:494
+msgid "Required"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Mapping.js:239
+msgid "Accepted values (click to add a replace rule)"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Mapping.js:264
+msgid "A custom element. Job boards ignore elements they do not know."
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Mapping.js:273
+msgid "Full example value"
+msgstr ""
+
+#: build/index.js:6
+#: src/app/tabs/Mapping.js:352
+msgid "Required elements are missing"
+msgstr ""
+
+#. translators: %s: job board name.
+#: build/index.js:7
+#: src/app/tabs/Mapping.js:371
+#, js-format
+msgid "%s rejects jobs without these elements."
+msgstr ""
+
+#: build/index.js:7
+#: src/app/FeedEditor.js:448
+#: src/app/tabs/Mapping.js:381
+msgid "Field mapping"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Mapping.js:382
+msgid "Each row becomes one XML element for every job, in this order. Values update live from a real job as you edit."
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Mapping.js:391
+#: src/app/tabs/Mapping.js:394
+msgid "Example job"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Mapping.js:419
+#: src/app/tabs/Mapping.js:471
+msgid "XML element"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Mapping.js:420
+#: src/app/tabs/Mapping.js:518
+msgid "Comes from"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Mapping.js:422
+msgid "Field / value"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Mapping.js:425
+msgid "Example value"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Mapping.js:433
+msgid "No elements yet. Add one, or reset the mapping from the actions menu."
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Mapping.js:489
+msgid "Required by the job board"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Mapping.js:502
+msgid "Used twice; the last row wins."
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Mapping.js:510
+msgid "Letters, numbers, - _ . only, not starting with a number."
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Mapping.js:538
+msgid "Not found on recent jobs."
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Mapping.js:556
+msgid "Hide options"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Mapping.js:560
+msgid "Formatting and replace rules"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Mapping.js:577
+msgid "Move up"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Mapping.js:587
+msgid "Move down"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:205
+#: src/app/tabs/Mapping.js:597
+msgid "Remove"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Mapping.js:622
+msgid "Add element"
+msgstr ""
+
+#. translators: %s: job title.
+#: build/index.js:7
+#: src/app/tabs/Mapping.js:632
+#, js-format
+msgid "Edit “%s”"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:43
+msgid "Feed address"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:45
+msgid "The URL you give to the job board."
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:52
+msgid "Address"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:55
+msgid "Changing the address breaks the old one. Update the job board after you save."
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:94
+msgid "Output"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:99
+msgid "Switches save right away."
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:103
+msgid "Feed header"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:104
+msgid "Add publisher, publisher URL and last build date before the jobs."
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:115
+msgid "Feed header turned on"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:119
+msgid "Feed header turned off"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:127
+msgid "Leave out empty elements"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:131
+msgid "Skip an element for a job when its value is empty, instead of writing an empty tag."
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:142
+msgid "Empty elements are left out"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:146
+msgid "Empty elements are included"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:155
+msgid "Cache"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:156
+msgid "Cleared automatically whenever a job changes, so this is only a safety net. 0 builds on every request."
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:167
+msgid "minutes"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:188
+msgid "Access key"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:189
+msgid "Optional. When set, the feed only opens with ?key=… in the URL. Usually not needed: the jobs are public on your site anyway."
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:206
+msgid "Generate"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:217
+msgid "No key"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:237
+msgid "Switching from another feed"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:242
+msgid "Moving from WP All Export or another plugin? Keep the job board’s settings exactly as they are."
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:249
+msgid "Also answer at these old URLs"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:255
+msgid "Not answered while the feed has an access key: a job board reading an old address cannot send the key. Remove the key to use old addresses."
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:259
+msgid "Paste the feed URL the job board already uses (for example a WP All Export “File URL”), one per line. Takes effect once the old plugin is deactivated."
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:285
+msgid "Not written while the feed has an access key: a plain file cannot check the key, so anyone could read it. Remove the key to use a static copy."
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Delivery.js:289
+msgid "Optional. A file in this plugin’s folder in your uploads, rewritten whenever a job changes. Use it if the job board reads a direct .xml file."
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Preview.js:90
+msgid "Checks every matching job against the job board’s rules, using the settings on screen."
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Preview.js:94
+msgid "Checks every matching job against the job board’s rules, including unsaved changes."
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Preview.js:103
+msgid "Show"
+msgstr ""
+
+#. translators: %d: count.
+#: build/index.js:7
+#: src/app/tabs/Preview.js:110
+#, js-format
+msgid "All (%d)"
+msgstr ""
+
+#. translators: %d: count.
+#: build/index.js:7
+#: src/app/tabs/Preview.js:120
+#, js-format
+msgid "Errors (%d)"
+msgstr ""
+
+#. translators: %d: count.
+#: build/index.js:7
+#: src/app/tabs/Preview.js:130
+#, js-format
+msgid "Warnings (%d)"
+msgstr ""
+
+#. translators: %d: number of jobs.
+#: build/index.js:7
+#: src/app/tabs/Preview.js:148
+#, js-format
+msgid "All %d jobs pass. Every required element has a value."
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Preview.js:154
+msgid "No jobs match yet, so there is nothing to check."
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Preview.js:172
+msgid "Error"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Preview.js:173
+msgid "Warning"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Preview.js:196
+#: src/app/tabs/Preview.js:229
+msgid "XML preview"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Preview.js:198
+msgid "The first two jobs, exactly as job boards will read them."
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Preview.js:210
+msgid "Copy XML"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Preview.js:218
+msgid "No jobs match"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/tabs/Preview.js:220
+msgid "Check the post type and filters on the Jobs tab."
+msgstr ""
+
+#: build/index.js:7
+#: src/app/FeedEditor.js:217
+msgid "Feed created and live"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/FeedEditor.js:218
+msgid "Give the feed URL to your job board."
+msgstr ""
+
+#: build/index.js:7
+#: src/app/FeedEditor.js:234
+msgid "Changes saved"
+msgstr ""
+
+#: build/index.js:7
+#: build/index.js:8
+#: src/app/FeedEditor.js:235
+#: src/app/FeedEditor.js:665
+msgid "The feed was rebuilt and is live."
+msgstr ""
+
+#: build/index.js:7
+#: src/app/FeedEditor.js:239
+msgid "Could not save the feed"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/FeedEditor.js:408
+msgid "This feed could not be loaded"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/FeedEditor.js:416
+msgid "Back to feeds"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/FeedEditor.js:438
+msgid "Overview"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/FeedEditor.js:443
+msgid "Jobs"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/FeedEditor.js:454
+msgid "Delivery"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/FeedEditor.js:459
+msgid "Preview"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/FeedEditor.js:277
+msgid "Saved and live."
+msgstr ""
+
+#: build/index.js:7
+#: src/app/FeedEditor.js:281
+msgid "Could not save that setting"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/FeedEditor.js:494
+msgid "Draft · not live yet"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/FeedEditor.js:499
+msgid "Unsaved changes"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/FeedEditor.js:505
+msgid "Live"
+msgstr ""
+
+#: build/index.js:7
+#: src/app/FeedEditor.js:522
+msgid "Untitled feed"
+msgstr ""
+
+#: build/index.js:8
+#: build/index.js:9
+#: src/app/App.js:52
+#: src/app/FeedEditor.js:291
+msgid "Discard unsaved changes?"
+msgstr ""
+
+#: build/index.js:8
+#: src/app/FeedEditor.js:292
+msgid "The feed goes back to its last saved settings."
+msgstr ""
+
+#: build/index.js:8
+#: build/index.js:9
+#: src/app/App.js:63
+#: src/app/FeedEditor.js:296
+msgid "Discard changes"
+msgstr ""
+
+#: build/index.js:8
+#: src/app/FeedEditor.js:561
+#: src/app/Settings.js:134
+msgid "Discard"
+msgstr ""
+
+#: build/index.js:8
+#: src/app/FeedEditor.js:570
+#: src/app/Settings.js:143
+msgid "Save (Ctrl/⌘ + S)"
+msgstr ""
+
+#: build/index.js:8
+#: src/app/FeedEditor.js:576
+msgid "Create feed"
+msgstr ""
+
+#: build/index.js:8
+#: src/app/FeedEditor.js:577
+msgid "Save changes"
+msgstr ""
+
+#: build/index.js:8
+#: src/app/FeedEditor.js:598
+msgid "Import settings…"
+msgstr ""
+
+#: build/index.js:8
+#: src/app/FeedEditor.js:606
+msgid "Import a settings file…"
+msgstr ""
+
+#: build/index.js:8
+#: src/app/FeedEditor.js:614
+msgid "Reset field mapping"
+msgstr ""
+
+#: build/index.js:8
+#: src/app/FeedEditor.js:307
+msgid "Reset the field mapping?"
+msgstr ""
+
+#: build/index.js:8
+#: src/app/FeedEditor.js:308
+msgid "Every element goes back to the job board format’s default. Nothing changes on the live feed until you save."
+msgstr ""
+
+#: build/index.js:8
+#: src/app/FeedEditor.js:312
+msgid "Reset mapping"
+msgstr ""
+
+#: build/index.js:8
+#: src/app/FeedEditor.js:325
+msgid "Mapping reset"
+msgstr ""
+
+#: build/index.js:8
+#: src/app/FeedEditor.js:326
+msgid "Review it, then save to publish."
+msgstr ""
+
+#: build/index.js:8
+#: src/app/FeedEditor.js:639
+msgid "Feed sections"
+msgstr ""
+
+#: build/index.js:8
+#: src/app/FeedEditor.js:664
+msgid "Settings imported"
+msgstr ""
+
+#: build/index.js:8
+#: src/app/Settings.js:83
+#: src/app/Settings.js:92
+msgid "Settings saved"
+msgstr ""
+
+#: build/index.js:8
+#: src/app/Settings.js:84
+msgid "Reloading to update the dashboard menu…"
+msgstr ""
+
+#: build/index.js:8
+#: src/app/Settings.js:95
+msgid "Could not save the settings"
+msgstr ""
+
+#: build/index.js:8
+#: src/app/Settings.js:121
+msgid "Options that apply to every feed."
+msgstr ""
+
+#: build/index.js:8
+#: src/app/Settings.js:145
+msgid "Save settings"
+msgstr ""
+
+#: build/index.js:8
+#: src/app/Settings.js:157
+msgid "Could not load the settings"
+msgstr ""
+
+#: build/index.js:8
+#: src/app/Settings.js:185
+msgid "Built-in Jobs"
+msgstr ""
+
+#: build/index.js:8
+#: src/app/Settings.js:186
+msgid "A ready-made Jobs custom post type with standard job fields, for sites that do not already have one from ACF, JetEngine or WP Job Manager."
+msgstr ""
+
+#: build/index.js:8
+#: src/app/Settings.js:193
+msgid "Coming soon"
+msgstr ""
+
+#: build/index.js:8
+#: src/app/Settings.js:207
+msgid "View jobs"
+msgstr ""
+
+#: build/index.js:8
+#: src/app/Settings.js:214
+msgid "Manage jobs"
+msgstr ""
+
+#: build/index.js:8
+#: src/app/Settings.js:224
+msgid "Turn on Built-in Jobs"
+msgstr ""
+
+#: build/index.js:8
+#: src/app/Settings.js:228
+msgid "Adds a Jobs menu to the dashboard and creates a Jobs custom post type with standard job fields: company, location, how to apply, salary, employment type, experience level and expiry date. New LinkedIn feeds on Jobs are mapped for you. If you turn it off later, the Jobs menu disappears, but every job you added is kept and comes back when you turn it on again."
+msgstr ""
+
+#: build/index.js:8
+#: src/app/Settings.js:240
+msgid "Public job pages"
+msgstr ""
+
+#: build/index.js:8
+#: src/app/Settings.js:244
+msgid "Gives each job its own page on your site, plus a page listing every job. Job boards send applicants to these pages, and Google for Jobs reads them. Turn this off to keep jobs in your feeds only."
+msgstr ""
+
+#: build/index.js:8
+#: src/app/Settings.js:251
+msgid "Job page address"
+msgstr ""
+
+#. translators: %s: example job page URL.
+#: build/index.js:9
+#: src/app/Settings.js:257
+#, js-format
+msgid "For example: %s. Pick a word no page on your site already uses."
+msgstr ""
+
+#: build/index.js:9
+#: src/app/Settings.js:264
+msgid "marketing-manager"
+msgstr ""
+
+#: build/index.js:9
+#: src/app/Settings.js:295
+msgid "Used in feed headers, and for any job that does not have its own company details. Leave empty to use your site details."
+msgstr ""
+
+#: build/index.js:9
+#: src/app/Settings.js:337
+msgid "Data"
+msgstr ""
+
+#: build/index.js:9
+#: src/app/Settings.js:341
+msgid "Delete BizPro Job Feeds data when the plugin is deleted"
+msgstr ""
+
+#: build/index.js:9
+#: src/app/Settings.js:345
+msgid "Removes feeds, settings and cached feeds when you delete BizPro Job Feeds from the Plugins screen. Jobs and static feed files are always kept. Turn this off to keep everything for a reinstall."
+msgstr ""
+
+#: build/index.js:9
+#: src/app/App.js:55
+msgid "Your settings have not been saved. Leaving now discards them."
+msgstr ""
+
+#: build/index.js:9
+#: src/app/App.js:59
+msgid "Your changes to this feed have not been saved. Leaving now discards them."
+msgstr ""
+
+#: build/index.js:9
+#: src/app/App.js:155
+msgid "Breadcrumb"
+msgstr ""
+
+#: build/index.js:9
+#: src/app/App.js:235
+msgid "BIZPROWEB (opens in a new tab)"
+msgstr ""
+
+#: build/index.js:9
+#: src/app/App.js:252
+msgid "One last step: remove \"Job Board Feeds\""
+msgstr ""
+
+#: build/index.js:9
+#: src/app/App.js:258
+msgid "Go to Plugins"
+msgstr ""
+
+#. translators: %d: number of feeds.
+#: build/index.js:10
+#: src/app/App.js:268
+#, js-format
+msgid "BizPro Job Feeds imported %d feed from Job Board Feeds, its earlier name, and its addresses have not changed."
+msgid_plural "BizPro Job Feeds imported %d feeds from Job Board Feeds, its earlier name, and their addresses have not changed."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/index.js:10
+#: src/app/App.js:276
+msgid "Deactivate and delete the old plugin to finish."
+msgstr ""
+
+#: build/index.js:10
+#: src/app/App.js:288
+msgid "Old static copies are no longer updated"
+msgstr ""
+
+#: build/index.js:10
+#: src/app/App.js:299
+msgid "An earlier version wrote static copies of your feeds to the files below. Static copies are now kept in their own folder, so these files are no longer updated, but they can still be downloaded. If a job board reads one of them, give it the new address from the feed’s Overview tab. Then delete the old file, for example with your host’s file manager. BizPro Job Feeds never deletes files outside its own folder."
+msgstr ""
+
+#: build/index.js:10
+#: src/app/App.js:339
+msgid "Feeds are built live from your published jobs and refresh the moment a job changes."
+msgstr ""
+
+#: build/index.js:10
+#: src/app/App.js:346
+msgid "Made with <heart /> in Miami Beach by <link>BIZPROWEB</link>"
+msgstr ""
+
+#: build/index.js:10
+#: src/app/App.js:355
+msgid "love"
+msgstr ""

@@ -1,0 +1,28 @@
+/* ==========================================================================
+   Built-in Jobs: "Job details" panels in the block editor sidebar.
+   ========================================================================== */
+
+.bizpro-job-feeds-job-editor__fields {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+/* Paired fields (salary minimum and maximum, currency and period). */
+.bizpro-job-feeds-job-editor__row.is-split {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 12px;
+	align-items: start;
+}
+
+.bizpro-job-feeds-job-editor__hint {
+	margin: 6px 0 0;
+	font-size: 12px;
+	line-height: 1.4;
+	color: #cc1818;
+}
+
+.bizpro-job-feeds-job-editor__hint:empty {
+	margin: 0;
+}
